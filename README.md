@@ -13,3 +13,9 @@ collecting zone and it will release wastage.All the task will do automatically.
 Users can give Satellite coordinate to clean pre-define location.this boat is 
 conducted by solar power so it will be a sustainable solution for collect ocean 
 garbage.
+
+## Engineering context and validation
+
+Environmental monitoring and autonomous cleanup boat concept using Raspberry Pi, GPS and satellite data. Field performance is not validated.
+
+[Electronics engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
