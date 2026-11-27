@@ -19,3 +19,7 @@ garbage.
 Environmental monitoring and autonomous cleanup boat concept using Raspberry Pi, GPS and satellite data. Field performance is not validated.
 
 [Electronics engineering portfolio](https://jewel3g.github.io). Production readiness is not independently verified.
+
+## Proposed engineering evaluation
+
+Document the system boundary and operating environment. For any deployed electronic or mechanical subsystem, record power consumption, ingress protection requirements, maintenance access and fault recovery. Quantify collection performance using a defined test procedure rather than unverified environmental impact claims.
